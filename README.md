@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cloudflare WebSockets & Durable Objects](https://cloudflare.com)**  
-
-  Global Anycast WebSocket proxy and stateful edge runtime featuring WebSocket Hibernation APIs that keep millions of idle connections open at the edge while billing only when messages arrive.
-
-
-
-- **[Pusher Channels](https://pusher.com)**  
-
-  Managed real-time messaging SaaS offering pub/sub channels, presence tracking, client events, and webhooks for live dashboards, notifications, and chat applications.
-
-
-
-- **[Ably](https://ably.com)**  
-
-  Enterprise real-time experience infrastructure providing globally distributed WebSocket/SSE pub/sub, guaranteed message ordering, presence, and high-throughput edge fan-out.
-
-
-
-- **[PubNub](https://pubnub.com)**  
-
-  Global real-time communication API and edge messaging network delivering sub-100ms pub/sub, mobile push notifications, access manager permissions, and serverless functions.
-
-
-
-- **[Socket.IO (Enterprise / Managed Integrations)](https://socket.io)**  
-
-  Ubiquitous bidirectional event-based real-time communication framework with automatic HTTP long-polling fallback, room broadcasting, and multi-node Redis/Postgres adapters.
-
-
-
-- **[Supabase Realtime](https://supabase.com)**  
-
-  Globally distributed Elixir-powered WebSocket cluster supporting Broadcast ephemeral messaging, Presence state sync, and PostgreSQL Change Data Capture (CDC) streaming.
-
-
-
-- **[PartyKit (by Cloudflare)](https://partykit.io)**  
-
-  Developer-first edge platform for building stateful multiplayer applications, collaborative cursors, and AI agent rooms running on Cloudflare Durable Objects.
-
-
-
-- **[Liveblocks](https://liveblocks.io)**  
-
-  Ready-made real-time collaboration infrastructure offering hosted WebSocket rooms, conflict-free storage (CRDTs), live cursors, comments, and notifications SDKs.
-
-
-
-- **[Centrifugo Pro (Hosted / Enterprise)](https://centrifugal.dev)**  
-
-  Commercial edition of the high-performance real-time messaging server adding ClickHouse analytics, single-node tracing, push notifications, and enterprise support.
-
-
-
-- **[AWS API Gateway WebSockets & AWS AppSync Events](https://amazon.com)**  
-
-  Fully managed serverless WebSocket API gateway maintaining persistent client connections at the edge and routing `$connect`, `$disconnect`, and message frames to AWS Lambda or HTTP backends.
+| Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[AWS API Gateway WebSockets & AWS AppSync Events](https://amazon.com)** | Fully managed serverless WebSocket API gateway maintaining persistent client connections at the edge and routing `$connect`, `$disconnect`, and message frames to AWS Lambda or HTTP backends. | **$1.00 / million messages** + **$0.25 / million connection minutes** (pay-as-you-go after free tier) | **12-month Free Tier:** 1M messages/month and 750,000 connection minutes/month | **~$2T+ market cap** (Amazon; AWS ~$100B+ annual revenue) |
+| **[Cloudflare WebSockets & Durable Objects](https://cloudflare.com)** | Global Anycast WebSocket proxy and stateful edge runtime featuring WebSocket Hibernation APIs that keep millions of idle connections open at the edge while billing only when messages arrive. | **$5/month** (Workers Paid plan base; includes 10M requests/mo + 30M CPU ms) | **Free Forever:** 100,000 requests/day, 13,000 GB-s/day compute, 5 GB SQLite storage | **~$110B–$125B market cap** (~$2.73B TTM revenue) |
+| **[PartyKit (by Cloudflare)](https://partykit.io)** | Developer-first edge platform for building stateful multiplayer applications, collaborative cursors, and AI agent rooms running on Cloudflare Durable Objects. | **$5/month** (via Cloudflare Workers Paid plan; no extra PartyKit platform fee) | **Free Forever:** 100,000 requests/day, 10 ms CPU/invocation (Cloudflare Workers Free) | **~$110B–$125B market cap** (Acquired by Cloudflare) |
+| **[Supabase Realtime](https://supabase.com)** | Globally distributed Elixir-powered WebSocket cluster supporting Broadcast ephemeral messaging, Presence state sync, and PostgreSQL Change Data Capture (CDC) streaming. | **$25/month** per project (Pro plan; includes 5M messages/mo, 10,000 concurrent connections) | **Free Forever:** 200 concurrent connections, 2M messages/month, 100 msgs/sec (pauses after 7 days inactivity) | **~$10.5B–$11B valuation** (~$170M+ est. ARR) |
+| **[Ably](https://ably.com)** | Enterprise real-time experience infrastructure providing globally distributed WebSocket/SSE pub/sub, guaranteed message ordering, presence, and high-throughput edge fan-out. | **$29/month** (Pro plan base + usage; scales by messages & connections) | **Free Forever:** 500 MAUs, 6M messages/month, 200–500 concurrent connections, 500 channels | **~$2.1B peak valuation** (~$13.9M revenue; $78M raised) |
+| **[PubNub](https://pubnub.com)** | Global real-time communication API and edge messaging network delivering sub-100ms pub/sub, mobile push notifications, access manager permissions, and serverless functions. | **$25/month** (Intro plan for 500 MAUs) / **$98/month** (Starter plan for 1,000 MAUs & 3M tx/mo) | **Free Forever:** 200 MAUs or 1M transactions/month (whichever comes first), 1 GB storage | **~$220M–$450M est. valuation** (~$27M–$46M est. ARR) |
+| **[Pusher Channels](https://pusher.com)** | Managed real-time messaging SaaS offering pub/sub channels, presence tracking, client events, and webhooks for live dashboards, notifications, and chat applications. | **$49/month** (Startup plan: 1M messages/day, 500 concurrent connections) | **Free Forever (Sandbox):** 200,000 messages/day, 100 concurrent connections | **$35M acquisition** (by MessageBird/Bird, valued at ~$3B) |
+| **[Liveblocks](https://liveblocks.io)** | Ready-made real-time collaboration infrastructure offering hosted WebSocket rooms, conflict-free storage (CRDTs), live cursors, comments, and notifications SDKs. | **$30/month** billed monthly ($25/mo annually; Pro plan with usage credits) | **Free Forever:** Unlimited MAUs, 500 monthly active rooms, 10 connections/room, 3,000 collab mins/mo | **~$1.7M est. ARR** ($5M–$6.4M seed funding) |
+| **[Centrifugo Pro (Hosted / Enterprise)](https://centrifugal.dev)** | Commercial edition of the high-performance real-time messaging server adding ClickHouse analytics, single-node tracing, push notifications, and enterprise support. | **Flat-rate company-wide license** (per-company quote; no per-message or per-connection fees) | **Free Sandbox Mode:** Unlimited time with all Pro features, capped at 20 concurrent connections, 2 nodes, 5 req/sec | **Private / Bootstrapped** (<$5M est. revenue) |
+| **[Socket.IO (Enterprise / Managed Integrations)](https://socket.io)** | Ubiquitous bidirectional event-based real-time communication framework with automatic HTTP long-polling fallback, room broadcasting, and multi-node Redis/Postgres adapters. | **$0** (MIT open-source; managed hosting via Azure Web PubSub starting at ~$49/mo per unit) | **Free Forever:** Unlimited connections & messages when self-hosted (MIT license) | **Open-Source Project** ($0 / community-funded) |
 
 
 
