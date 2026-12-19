@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e1a"/>
+      <stop offset="50%" stop-color="#111936"/>
+      <stop offset="100%" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)"/>
+
+  <!-- Animated Ambient Orbs (behind text) -->
+  <circle cx="220" cy="160" r="160" fill="url(#orb1)">
+    <animate attributeName="cx" values="220;280;220" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;130;160" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="980" cy="160" r="180" fill="url(#orb2)">
+    <animate attributeName="cx" values="980;920;980" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="cy" values="160;190;160" dur="10s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Animated Edge WebSocket Connections (behind text) -->
+  <g stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.35" fill="none">
+    <path d="M 80 70 Q 320 20 600 60 T 1120 75" stroke-dasharray="6 6">
+      <animate attributeName="stroke-dashoffset" from="0" to="-48" dur="3s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 60 250 Q 350 290 600 255 T 1140 245" stroke-dasharray="6 6" stroke="#a855f7">
+      <animate attributeName="stroke-dashoffset" from="0" to="48" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Pulse Dots -->
+  <circle r="4" fill="#38bdf8">
+    <animateMotion path="M 80 70 Q 320 20 600 60 T 1120 75" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="4" fill="#c084fc">
+    <animateMotion path="M 1140 245 Q 850 285 600 255 T 60 250" dur="4.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Foreground Title & Subtitle -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="138" font-size="42" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Edge WebSocket Proxying
+    </text>
+    <rect x="380" y="156" width="440" height="3" rx="1.5" fill="url(#accentGrad)"/>
+    <text x="600" y="192" font-size="18" font-weight="500" fill="#cbd5e1">
+      Real-Time Pub/Sub, Stateful Edge Rooms, High-Concurrency Gateways &amp; Hibernation
+    </text>
+    <text x="600" y="224" font-size="14" font-weight="400" fill="#94a3b8">
+      Curated SaaS Platforms &amp; Open-Source Projects • WebSockets • SSE • WebTransport
+    </text>
+  </g>
+</svg>

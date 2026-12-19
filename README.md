@@ -1,46 +1,46 @@
-# Awesome-Edge-Websocket-Proxying
+![Awesome Edge WebSocket Proxying](assets/banner.svg)
 
-## Top Edge WebSocket Proxying Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Edge-Websocket-Proxying/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Edge-Websocket-Proxying?style=flat-square&color=gold" alt="Repo Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Edge-Websocket-Proxying/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🌐 Awesome Edge WebSocket Proxying
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Real-Time Pub/Sub Messaging, Stateful Edge Rooms & Multiplayer Sync, High-Concurrency WebSocket Gateways, SSE/WebTransport Proxies & Edge Connection Hibernation*  
-
+**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects for Edge WebSocket Proxying, Real-Time Pub/Sub Messaging, Stateful Edge Rooms & Multiplayer Sync**  
+*High-Concurrency WebSocket Gateways • SSE & WebTransport Proxies • Edge Connection Hibernation • CRDT & Presence Sync*  
 **Last updated: December 2026**
-
-
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Edge WebSocket Proxying**. These servers, edge runtimes, and pub/sub brokers offload millions of persistent bidirectional WebSocket, Server-Sent Events (SSE), and WebTransport connections at the network edge—managing connection hibernation, presence channels, room state synchronization, automatic reconnection, and HTTP webhook/gRPC translation for stateless backend APIs.
 
+**Examples** include AWS API Gateway WebSockets, Cloudflare WebSockets & Durable Objects, Supabase Realtime, Ably, PubNub, Pusher, PartyKit, Liveblocks, Centrifugo, and Socket.IO—alongside high-concurrency open-source engines like Caddy, Traefik, NGINX, Envoy, Pingora, uWebSockets, and NATS.
 
+Contributions welcome! Open a PR to add or update entries. Keep descriptions factual and link to official sites.
 
-**Examples** include Cloudflare WebSockets & Durable Objects, Pusher, Ably, PubNub, Socket.IO, Supabase Realtime, PartyKit, Liveblocks, Centrifugo, and AWS API Gateway WebSockets (the category leaders). 
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚖️ Disclaimer](#️-disclaimer)
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, high-concurrency real-time messaging servers (Centrifugo, Soketi, AnyCable, Mercure), multiplayer edge state runtimes (PartyKit, Colyseus, Y-Sweet, Hocuspocus), ultra-fast C++/Rust/Go WebSocket engines (uWebSockets, Gorilla, Tokio-Tungstenite), and edge reverse proxies (Envoy, NGINX, Caddy, Pingora) — ideal for real-time app developers, multiplayer game engineers, edge architects, and SREs.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+The global real-time messaging, edge WebSocket proxying, and pub/sub infrastructure market is estimated at **$5B–$8B+ annually** (growing at ~20%+ CAGR), propelled by AI agent streaming, collaborative SaaS, multiplayer gaming, and IoT telemetry. The sector is **moderately fragmented** rather than winner-take-all: hyperscalers (AWS, Cloudflare) dominate raw edge transport and serverless connection hibernation, while specialized pub/sub SaaS vendors (Ably, PubNub, Pusher) and open-source engines (Centrifugo, Socket.IO, NATS, Caddy) capture high-value developer workflows, presence, and self-hosted enterprise deployments.
 
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+---
 
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Paid Tier) | Free Tier Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,138 +55,116 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Centrifugo Pro (Hosted / Enterprise)](https://centrifugal.dev)** | Commercial edition of the high-performance real-time messaging server adding ClickHouse analytics, single-node tracing, push notifications, and enterprise support. | **Flat-rate company-wide license** (per-company quote; no per-message or per-connection fees) | **Free Sandbox Mode:** Unlimited time with all Pro features, capped at 20 concurrent connections, 2 nodes, 5 req/sec | **Private / Bootstrapped** (<$5M est. revenue) |
 | **[Socket.IO (Enterprise / Managed Integrations)](https://socket.io)** | Ubiquitous bidirectional event-based real-time communication framework with automatic HTTP long-polling fallback, room broadcasting, and multi-node Redis/Postgres adapters. | **$0** (MIT open-source; managed hosting via Azure Web PubSub starting at ~$49/mo per unit) | **Free Forever:** Unlimited connections & messages when self-hosted (MIT license) | **Open-Source Project** ($0 / community-funded) |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
 
-
-
-- **[Centrifugo (`centrifugal/centrifugo`)](https://github.com)**  
-
-  Flagship, language-agnostic open-source real-time messaging server written in Go capable of scaling to millions of simultaneous WebSocket, SSE, HTTP-streaming, and WebTransport connections alongside any backend.
-
-
-
-- **[Soketi (`soketi/soketi`)](https://github.com)**  
-
-  Fast, resilient, open-source Pusher-protocol-compatible WebSocket server built on `uWebSockets.js`—serving as a drop-in self-hosted replacement for Pusher Channels.
-
-
-
-- **[Supabase Realtime (`supabase/realtime`)](https://github.com)**  
-
-  Distributed, multi-tenant open-source WebSocket server written in Elixir and Phoenix Channels handling real-time broadcasts, shared user presence, and database change streams.
-
-
-
-- **[PartyKit (`partykit/partykit`)](https://github.com)**  
-
-  Open-source edge runtime and developer toolkit for creating on-demand, stateful WebSocket rooms and multiplayer backends powered by `workerd` and Durable Objects.
-
-
-
-- **[AnyCable](https://github.com)**  
-
-  High-performance open-source real-time server written in Go and Rust that offloads WebSocket connections from Ruby on Rails, Laravel, or Node.js backends via gRPC/HTTP RPC.
-
-
-
-- **[Mercure (`dunglas/mercure`)](https://github.com)**  
-
-  Modern, open-source real-time push protocol and hub written in Go built on top of Server-Sent Events (SSE) and HTTP/2+ with built-in JWT authorization and automatic reconnection.
-
-
-
-- **[Socket.IO (`socketio/socket.io`)](https://github.com)**  
-
-  Industry-standard open-source bidirectional real-time engine featuring rooms, namespaces, acknowledgments, and horizontal scaling via Redis, NATS, or Kafka adapters.
-
-
-
-- **[uWebSockets & uWebSockets.js (`uNetworking/uWebSockets`)](https://github.com)**  
-
-  Ultra-high-performance, standards-compliant C++ and Node.js WebSocket/HTTP server library engineered for minimal memory footprint and massive single-node connection density.
-
-
-
-- **[Gorilla WebSocket & `gobwas/ws`](https://github.com)**  
-
-  Zero-copy, low-overhead open-source WebSocket libraries in Go engineered to handle millions of concurrent persistent connections with minimal garbage collection pressure.
-
-
-
-- **[Hocuspocus](https://github.com)**  
-
-  Extensible open-source WebSocket backend written in TypeScript specifically designed for real-time collaborative rich-text editing and Yjs CRDT state synchronization.
-
-
-
-- **[Y-Sweet (Jamsocket)](https://github.com)**  
-
-  Open-source, high-performance Yjs CRDT WebSocket sync server written in Rust persisting document state directly to S3-compatible object storage.
-
-
-
-- **[Colyseus](https://github.com)**  
-
-  Authoritative open-source multiplayer game and real-time room server for Node.js featuring automatic binary delta state synchronization, matchmaking, and horizontal scaling.
-
-
-
-- **[Nakama (Heroic Labs)](https://github.com)**  
-
-  Distributed open-source real-time social and multiplayer server written in Go supporting high-concurrency WebSocket/rUDP sockets, authoritative rooms, chat, and leaderboards.
-
-
-
-- **[NATS Server (with Native WebSocket Support)](https://github.com)**  
-
-  Ultra-fast open-source distributed messaging system supporting native browser WebSocket connections, leaf-node edge clustering, and JetStream replayable pub/sub subjects.
-
-
-
-- **[EMQX](https://github.com)**  
-
-  Massively scalable open-source distributed broker written in Erlang/OTP supporting MQTT over WebSockets for millions of concurrent IoT, mobile, and edge clients.
-
-
-
-- **[Envoy Proxy](https://github.com)**  
-
-  CNCF graduated cloud-native edge proxy offering full HTTP/1.1 `Upgrade: websocket` and HTTP/2 extended `CONNECT` tunneling, per-connection rate limiting, and draining.
-
-
-
-- **[NGINX (`nginx/nginx`)](https://github.com)**  
-
-  Ubiquitous open-source edge reverse proxy supporting high-concurrency WebSocket proxying, TLS termination, IP-hash/consistent-hash sticky routing, and connection timeouts.
-
-
-
-- **[Caddy (`caddyserver/caddy`)](https://github.com)**  
-
+- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern, memory-safe open-source edge web server written in Go providing zero-configuration WebSocket reverse proxying, automatic Let's Encrypt TLS, and HTTP/3.
 
-
-
-- **[Traefik Proxy](https://github.com)**  
-
+- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native open-source edge router that automatically detects Kubernetes/Docker services and proxies WebSocket and gRPC streams with dynamic load balancing.
 
+- **[Socket.IO (`socketio/socket.io`)](https://github.com/socketio/socket.io)** [![GitHub stars](https://img.shields.io/github/stars/socketio/socket.io?style=social&color=white)](https://github.com/socketio/socket.io/stargazers)  
+  Industry-standard open-source bidirectional real-time engine featuring rooms, namespaces, acknowledgments, and horizontal scaling via Redis, NATS, or Kafka adapters.
 
+- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+  Ubiquitous open-source edge reverse proxy supporting high-concurrency WebSocket proxying, TLS termination, IP-hash/consistent-hash sticky routing, and connection timeouts.
 
-- **[LiveKit](https://github.com)**  
+- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+  CNCF graduated cloud-native edge proxy offering full HTTP/1.1 `Upgrade: websocket` and HTTP/2 extended `CONNECT` tunneling, per-connection rate limiting, and draining.
 
+- **[Pingora (`cloudflare/pingora`)](https://github.com/cloudflare/pingora)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
+  Memory-safe open-source programmable Rust proxy framework engineered by Cloudflare to handle massive edge connection concurrency and WebSocket upgrades.
+
+- **[Gorilla WebSocket (`gorilla/websocket`)](https://github.com/gorilla/websocket)** [![GitHub stars](https://img.shields.io/github/stars/gorilla/websocket?style=social&color=white)](https://github.com/gorilla/websocket/stargazers)  
+  Battle-tested, fast, and widely adopted open-source WebSocket implementation for Go powering high-concurrency edge gateways and real-time backends.
+
+- **[`ws` (`websockets/ws`)](https://github.com/websockets/ws)** [![GitHub stars](https://img.shields.io/github/stars/websockets/ws?style=social&color=white)](https://github.com/websockets/ws/stargazers)  
+  Simple to use, blazing fast, and thoroughly tested WebSocket client and server implementation for Node.js.
+
+- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   Scalable open-source WebRTC and WebSocket real-time signaling/media platform written in Go supporting low-latency data channels, rooms, and multi-region edge routing.
 
+- **[NATS Server (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+  Ultra-fast open-source distributed messaging system supporting native browser WebSocket connections, leaf-node edge clustering, and JetStream replayable pub/sub subjects.
 
+- **[uWebSockets (`uNetworking/uWebSockets`)](https://github.com/uNetworking/uWebSockets)** [![GitHub stars](https://img.shields.io/github/stars/uNetworking/uWebSockets?style=social&color=white)](https://github.com/uNetworking/uWebSockets/stargazers)  
+  Ultra-high-performance, standards-compliant C++ and Node.js WebSocket/HTTP server library engineered for minimal memory footprint and massive single-node connection density.
 
-### Additional Strong Open-Source Options
+- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
+  Massively scalable open-source distributed broker written in Erlang/OTP supporting MQTT over WebSockets for millions of concurrent IoT, mobile, and edge clients.
 
+- **[Nakama (`heroiclabs/nakama`)](https://github.com/heroiclabs/nakama)** [![GitHub stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers)  
+  Distributed open-source real-time social and multiplayer server written in Go supporting high-concurrency WebSocket/rUDP sockets, authoritative rooms, chat, and leaderboards.
 
+- **[Centrifugo (`centrifugal/centrifugo`)](https://github.com/centrifugal/centrifugo)** [![GitHub stars](https://img.shields.io/github/stars/centrifugal/centrifugo?style=social&color=white)](https://github.com/centrifugal/centrifugo/stargazers)  
+  Flagship, language-agnostic open-source real-time messaging server written in Go capable of scaling to millions of simultaneous WebSocket, SSE, HTTP-streaming, and WebTransport connections alongside any backend.
 
-- **[Pingora (Cloudflare)](https://github.com)** — Memory-safe open-source programmable Rust proxy framework engineered by Cloudflare to handle massive edge connection concurrency and WebSocket upgrades.
+- **[websocat (`vi/websocat`)](https://github.com/vi/websocat)** [![GitHub stars](https://img.shields.io/github/stars/vi/websocat?style=social&color=white)](https://github.com/vi/websocat/stargazers)  
+  Indispensable open-source command-line WebSocket client, proxy, and `socat`-style debugging utility written in Rust for testing edge WebSocket endpoints.
 
-- **[Pushpin (Fastly / Fanout)](https://github.com)** — Open-source reverse proxy written in C++/Rust that translates long-lived WebSocket, SSE, and HTTP streaming connections into stateless HTTP requests to your backend.
+- **[Supabase Realtime (`supabase/realtime`)](https://github.com/supabase/realtime)** [![GitHub stars](https://img.shields.io/github/stars/supabase/realtime?style=social&color=white)](https://github.com/supabase/realtime/stargazers)  
+  Distributed, multi-tenant open-source WebSocket server written in Elixir and Phoenix Channels handling real-time broadcasts, shared user presence, and database change streams.
 
-- **[websocat](https://github.com)** — Indispensable open-source command-line WebSocket client, proxy, and `socat`-style debugging utility written in Rust for testing edge WebSocket endpoints.
+- **[Colyseus (`colyseus/colyseus`)](https://github.com/colyseus/colyseus)** [![GitHub stars](https://img.shields.io/github/stars/colyseus/colyseus?style=social&color=white)](https://github.com/colyseus/colyseus/stargazers)  
+  Authoritative open-source multiplayer game and real-time room server for Node.js featuring automatic binary delta state synchronization, matchmaking, and horizontal scaling.
+
+- **[PartyKit (`partykit/partykit`)](https://github.com/partykit/partykit)** [![GitHub stars](https://img.shields.io/github/stars/partykit/partykit?style=social&color=white)](https://github.com/partykit/partykit/stargazers)  
+  Open-source edge runtime and developer toolkit for creating on-demand, stateful WebSocket rooms and multiplayer backends powered by `workerd` and Durable Objects.
+
+- **[Soketi (`soketi/soketi`)](https://github.com/soketi/soketi)** [![GitHub stars](https://img.shields.io/github/stars/soketi/soketi?style=social&color=white)](https://github.com/soketi/soketi/stargazers)  
+  Fast, resilient, open-source Pusher-protocol-compatible WebSocket server built on `uWebSockets.js`—serving as a drop-in self-hosted replacement for Pusher Channels.
+
+- **[Mercure (`dunglas/mercure`)](https://github.com/dunglas/mercure)** [![GitHub stars](https://img.shields.io/github/stars/dunglas/mercure?style=social&color=white)](https://github.com/dunglas/mercure/stargazers)  
+  Modern, open-source real-time push protocol and hub written in Go built on top of Server-Sent Events (SSE) and HTTP/2+ with built-in JWT authorization and automatic reconnection.
+
+- **[Pushpin (`fanout/pushpin`)](https://github.com/fanout/pushpin)** [![GitHub stars](https://img.shields.io/github/stars/fanout/pushpin?style=social&color=white)](https://github.com/fanout/pushpin/stargazers)  
+  Open-source reverse proxy written in C++/Rust that translates long-lived WebSocket, SSE, and HTTP streaming connections into stateless HTTP requests to your backend.
+
+- **[VerneMQ (`vernemq/vernemq`)](https://github.com/vernemq/vernemq)** [![GitHub stars](https://img.shields.io/github/stars/vernemq/vernemq?style=social&color=white)](https://github.com/vernemq/vernemq/stargazers)  
+  High-performance, distributed Erlang/OTP MQTT & WebSocket message broker built for horizontal scalability and fault tolerance.
+
+- **[Hocuspocus (`ueberdosis/hocuspocus`)](https://github.com/ueberdosis/hocuspocus)** [![GitHub stars](https://img.shields.io/github/stars/ueberdosis/hocuspocus?style=social&color=white)](https://github.com/ueberdosis/hocuspocus/stargazers)  
+  Extensible open-source WebSocket backend written in TypeScript specifically designed for real-time collaborative rich-text editing and Yjs CRDT state synchronization.
+
+- **[Tokio-Tungstenite (`snapview/tokio-tungstenite`)](https://github.com/snapview/tokio-tungstenite)** [![GitHub stars](https://img.shields.io/github/stars/snapview/tokio-tungstenite?style=social&color=white)](https://github.com/snapview/tokio-tungstenite/stargazers)  
+  Asynchronous WebSocket library for Rust built on Tokio, widely used for high-throughput edge proxies and custom WebSocket gateways.
+
+- **[AnyCable (`anycable/anycable`)](https://github.com/anycable/anycable)** [![GitHub stars](https://img.shields.io/github/stars/anycable/anycable?style=social&color=white)](https://github.com/anycable/anycable/stargazers)  
+  High-performance open-source real-time server written in Go and Rust that offloads WebSocket connections from Ruby on Rails, Laravel, or Node.js backends via gRPC/HTTP RPC.
+
+- **[Y-Sweet (`jamsocket/y-sweet`)](https://github.com/jamsocket/y-sweet)** [![GitHub stars](https://img.shields.io/github/stars/jamsocket/y-sweet?style=social&color=white)](https://github.com/jamsocket/y-sweet/stargazers)  
+  Open-source, high-performance Yjs CRDT WebSocket sync server written in Rust persisting document state directly to S3-compatible object storage.
+
+---
+
+## 🤝 How to Contribute
+
+1. Fork this repository.
+2. Add your entry under the appropriate section (`SaaS/Hosted Platforms` or `Open-Source GitHub Projects`), keeping descriptions factual and concise.
+3. Open a Pull Request!
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Edge-Websocket-Proxying&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Edge-Websocket-Proxying&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Edge WebSocket Proxying**! If you found this curated list helpful:
+- ⭐ **Star** this repository
+- 🍴 **Fork** it to customize for your team
+- 📣 **Share** it with fellow real-time & edge architects
+- ☕ **[Buy Me a Coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, free tier limits, company valuations, and star counts are accurate as of December 2026 and are subject to change. Always verify official documentation before making architectural or purchasing decisions.
