@@ -59,84 +59,84 @@ The global real-time messaging, edge WebSocket proxying, and pub/sub infrastruct
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** [![GitHub stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
+- **[Caddy (`caddyserver/caddy`)](https://github.com/caddyserver/caddy)** [![GitHub_Stars](https://img.shields.io/github/stars/caddyserver/caddy?style=social&color=white)](https://github.com/caddyserver/caddy/stargazers)  
   Modern, memory-safe open-source edge web server written in Go providing zero-configuration WebSocket reverse proxying, automatic Let's Encrypt TLS, and HTTP/3.
 
-- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** [![GitHub stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
+- **[Traefik Proxy (`traefik/traefik`)](https://github.com/traefik/traefik)** [![GitHub_Stars](https://img.shields.io/github/stars/traefik/traefik?style=social&color=white)](https://github.com/traefik/traefik/stargazers)  
   Cloud-native open-source edge router that automatically detects Kubernetes/Docker services and proxies WebSocket and gRPC streams with dynamic load balancing.
 
-- **[Socket.IO (`socketio/socket.io`)](https://github.com/socketio/socket.io)** [![GitHub stars](https://img.shields.io/github/stars/socketio/socket.io?style=social&color=white)](https://github.com/socketio/socket.io/stargazers)  
+- **[Socket.IO (`socketio/socket.io`)](https://github.com/socketio/socket.io)** [![GitHub_Stars](https://img.shields.io/github/stars/socketio/socket.io?style=social&color=white)](https://github.com/socketio/socket.io/stargazers)  
   Industry-standard open-source bidirectional real-time engine featuring rooms, namespaces, acknowledgments, and horizontal scaling via Redis, NATS, or Kafka adapters.
 
-- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** [![GitHub stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
+- **[NGINX (`nginx/nginx`)](https://github.com/nginx/nginx)** [![GitHub_Stars](https://img.shields.io/github/stars/nginx/nginx?style=social&color=white)](https://github.com/nginx/nginx/stargazers)  
   Ubiquitous open-source edge reverse proxy supporting high-concurrency WebSocket proxying, TLS termination, IP-hash/consistent-hash sticky routing, and connection timeouts.
 
-- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
+- **[Envoy Proxy (`envoyproxy/envoy`)](https://github.com/envoyproxy/envoy)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/envoy?style=social&color=white)](https://github.com/envoyproxy/envoy/stargazers)  
   CNCF graduated cloud-native edge proxy offering full HTTP/1.1 `Upgrade: websocket` and HTTP/2 extended `CONNECT` tunneling, per-connection rate limiting, and draining.
 
-- **[Pingora (`cloudflare/pingora`)](https://github.com/cloudflare/pingora)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
+- **[Pingora (`cloudflare/pingora`)](https://github.com/cloudflare/pingora)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/pingora?style=social&color=white)](https://github.com/cloudflare/pingora/stargazers)  
   Memory-safe open-source programmable Rust proxy framework engineered by Cloudflare to handle massive edge connection concurrency and WebSocket upgrades.
 
-- **[Gorilla WebSocket (`gorilla/websocket`)](https://github.com/gorilla/websocket)** [![GitHub stars](https://img.shields.io/github/stars/gorilla/websocket?style=social&color=white)](https://github.com/gorilla/websocket/stargazers)  
+- **[Gorilla WebSocket (`gorilla/websocket`)](https://github.com/gorilla/websocket)** [![GitHub_Stars](https://img.shields.io/github/stars/gorilla/websocket?style=social&color=white)](https://github.com/gorilla/websocket/stargazers)  
   Battle-tested, fast, and widely adopted open-source WebSocket implementation for Go powering high-concurrency edge gateways and real-time backends.
 
-- **[`ws` (`websockets/ws`)](https://github.com/websockets/ws)** [![GitHub stars](https://img.shields.io/github/stars/websockets/ws?style=social&color=white)](https://github.com/websockets/ws/stargazers)  
+- **[`ws` (`websockets/ws`)](https://github.com/websockets/ws)** [![GitHub_Stars](https://img.shields.io/github/stars/websockets/ws?style=social&color=white)](https://github.com/websockets/ws/stargazers)  
   Simple to use, blazing fast, and thoroughly tested WebSocket client and server implementation for Node.js.
 
-- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
+- **[LiveKit (`livekit/livekit`)](https://github.com/livekit/livekit)** [![GitHub_Stars](https://img.shields.io/github/stars/livekit/livekit?style=social&color=white)](https://github.com/livekit/livekit/stargazers)  
   Scalable open-source WebRTC and WebSocket real-time signaling/media platform written in Go supporting low-latency data channels, rooms, and multi-region edge routing.
 
-- **[NATS Server (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
+- **[NATS Server (`nats-io/nats-server`)](https://github.com/nats-io/nats-server)** [![GitHub_Stars](https://img.shields.io/github/stars/nats-io/nats-server?style=social&color=white)](https://github.com/nats-io/nats-server/stargazers)  
   Ultra-fast open-source distributed messaging system supporting native browser WebSocket connections, leaf-node edge clustering, and JetStream replayable pub/sub subjects.
 
-- **[uWebSockets (`uNetworking/uWebSockets`)](https://github.com/uNetworking/uWebSockets)** [![GitHub stars](https://img.shields.io/github/stars/uNetworking/uWebSockets?style=social&color=white)](https://github.com/uNetworking/uWebSockets/stargazers)  
+- **[uWebSockets (`uNetworking/uWebSockets`)](https://github.com/uNetworking/uWebSockets)** [![GitHub_Stars](https://img.shields.io/github/stars/uNetworking/uWebSockets?style=social&color=white)](https://github.com/uNetworking/uWebSockets/stargazers)  
   Ultra-high-performance, standards-compliant C++ and Node.js WebSocket/HTTP server library engineered for minimal memory footprint and massive single-node connection density.
 
-- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
+- **[EMQX (`emqx/emqx`)](https://github.com/emqx/emqx)** [![GitHub_Stars](https://img.shields.io/github/stars/emqx/emqx?style=social&color=white)](https://github.com/emqx/emqx/stargazers)  
   Massively scalable open-source distributed broker written in Erlang/OTP supporting MQTT over WebSockets for millions of concurrent IoT, mobile, and edge clients.
 
-- **[Nakama (`heroiclabs/nakama`)](https://github.com/heroiclabs/nakama)** [![GitHub stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers)  
+- **[Nakama (`heroiclabs/nakama`)](https://github.com/heroiclabs/nakama)** [![GitHub_Stars](https://img.shields.io/github/stars/heroiclabs/nakama?style=social&color=white)](https://github.com/heroiclabs/nakama/stargazers)  
   Distributed open-source real-time social and multiplayer server written in Go supporting high-concurrency WebSocket/rUDP sockets, authoritative rooms, chat, and leaderboards.
 
-- **[Centrifugo (`centrifugal/centrifugo`)](https://github.com/centrifugal/centrifugo)** [![GitHub stars](https://img.shields.io/github/stars/centrifugal/centrifugo?style=social&color=white)](https://github.com/centrifugal/centrifugo/stargazers)  
+- **[Centrifugo (`centrifugal/centrifugo`)](https://github.com/centrifugal/centrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/centrifugal/centrifugo?style=social&color=white)](https://github.com/centrifugal/centrifugo/stargazers)  
   Flagship, language-agnostic open-source real-time messaging server written in Go capable of scaling to millions of simultaneous WebSocket, SSE, HTTP-streaming, and WebTransport connections alongside any backend.
 
-- **[websocat (`vi/websocat`)](https://github.com/vi/websocat)** [![GitHub stars](https://img.shields.io/github/stars/vi/websocat?style=social&color=white)](https://github.com/vi/websocat/stargazers)  
+- **[websocat (`vi/websocat`)](https://github.com/vi/websocat)** [![GitHub_Stars](https://img.shields.io/github/stars/vi/websocat?style=social&color=white)](https://github.com/vi/websocat/stargazers)  
   Indispensable open-source command-line WebSocket client, proxy, and `socat`-style debugging utility written in Rust for testing edge WebSocket endpoints.
 
-- **[Supabase Realtime (`supabase/realtime`)](https://github.com/supabase/realtime)** [![GitHub stars](https://img.shields.io/github/stars/supabase/realtime?style=social&color=white)](https://github.com/supabase/realtime/stargazers)  
+- **[Supabase Realtime (`supabase/realtime`)](https://github.com/supabase/realtime)** [![GitHub_Stars](https://img.shields.io/github/stars/supabase/realtime?style=social&color=white)](https://github.com/supabase/realtime/stargazers)  
   Distributed, multi-tenant open-source WebSocket server written in Elixir and Phoenix Channels handling real-time broadcasts, shared user presence, and database change streams.
 
-- **[Colyseus (`colyseus/colyseus`)](https://github.com/colyseus/colyseus)** [![GitHub stars](https://img.shields.io/github/stars/colyseus/colyseus?style=social&color=white)](https://github.com/colyseus/colyseus/stargazers)  
+- **[Colyseus (`colyseus/colyseus`)](https://github.com/colyseus/colyseus)** [![GitHub_Stars](https://img.shields.io/github/stars/colyseus/colyseus?style=social&color=white)](https://github.com/colyseus/colyseus/stargazers)  
   Authoritative open-source multiplayer game and real-time room server for Node.js featuring automatic binary delta state synchronization, matchmaking, and horizontal scaling.
 
-- **[PartyKit (`partykit/partykit`)](https://github.com/partykit/partykit)** [![GitHub stars](https://img.shields.io/github/stars/partykit/partykit?style=social&color=white)](https://github.com/partykit/partykit/stargazers)  
+- **[PartyKit (`partykit/partykit`)](https://github.com/partykit/partykit)** [![GitHub_Stars](https://img.shields.io/github/stars/partykit/partykit?style=social&color=white)](https://github.com/partykit/partykit/stargazers)  
   Open-source edge runtime and developer toolkit for creating on-demand, stateful WebSocket rooms and multiplayer backends powered by `workerd` and Durable Objects.
 
-- **[Soketi (`soketi/soketi`)](https://github.com/soketi/soketi)** [![GitHub stars](https://img.shields.io/github/stars/soketi/soketi?style=social&color=white)](https://github.com/soketi/soketi/stargazers)  
+- **[Soketi (`soketi/soketi`)](https://github.com/soketi/soketi)** [![GitHub_Stars](https://img.shields.io/github/stars/soketi/soketi?style=social&color=white)](https://github.com/soketi/soketi/stargazers)  
   Fast, resilient, open-source Pusher-protocol-compatible WebSocket server built on `uWebSockets.js`—serving as a drop-in self-hosted replacement for Pusher Channels.
 
-- **[Mercure (`dunglas/mercure`)](https://github.com/dunglas/mercure)** [![GitHub stars](https://img.shields.io/github/stars/dunglas/mercure?style=social&color=white)](https://github.com/dunglas/mercure/stargazers)  
+- **[Mercure (`dunglas/mercure`)](https://github.com/dunglas/mercure)** [![GitHub_Stars](https://img.shields.io/github/stars/dunglas/mercure?style=social&color=white)](https://github.com/dunglas/mercure/stargazers)  
   Modern, open-source real-time push protocol and hub written in Go built on top of Server-Sent Events (SSE) and HTTP/2+ with built-in JWT authorization and automatic reconnection.
 
-- **[Pushpin (`fanout/pushpin`)](https://github.com/fanout/pushpin)** [![GitHub stars](https://img.shields.io/github/stars/fanout/pushpin?style=social&color=white)](https://github.com/fanout/pushpin/stargazers)  
+- **[Pushpin (`fanout/pushpin`)](https://github.com/fanout/pushpin)** [![GitHub_Stars](https://img.shields.io/github/stars/fanout/pushpin?style=social&color=white)](https://github.com/fanout/pushpin/stargazers)  
   Open-source reverse proxy written in C++/Rust that translates long-lived WebSocket, SSE, and HTTP streaming connections into stateless HTTP requests to your backend.
 
-- **[VerneMQ (`vernemq/vernemq`)](https://github.com/vernemq/vernemq)** [![GitHub stars](https://img.shields.io/github/stars/vernemq/vernemq?style=social&color=white)](https://github.com/vernemq/vernemq/stargazers)  
+- **[VerneMQ (`vernemq/vernemq`)](https://github.com/vernemq/vernemq)** [![GitHub_Stars](https://img.shields.io/github/stars/vernemq/vernemq?style=social&color=white)](https://github.com/vernemq/vernemq/stargazers)  
   High-performance, distributed Erlang/OTP MQTT & WebSocket message broker built for horizontal scalability and fault tolerance.
 
-- **[Hocuspocus (`ueberdosis/hocuspocus`)](https://github.com/ueberdosis/hocuspocus)** [![GitHub stars](https://img.shields.io/github/stars/ueberdosis/hocuspocus?style=social&color=white)](https://github.com/ueberdosis/hocuspocus/stargazers)  
+- **[Hocuspocus (`ueberdosis/hocuspocus`)](https://github.com/ueberdosis/hocuspocus)** [![GitHub_Stars](https://img.shields.io/github/stars/ueberdosis/hocuspocus?style=social&color=white)](https://github.com/ueberdosis/hocuspocus/stargazers)  
   Extensible open-source WebSocket backend written in TypeScript specifically designed for real-time collaborative rich-text editing and Yjs CRDT state synchronization.
 
-- **[Tokio-Tungstenite (`snapview/tokio-tungstenite`)](https://github.com/snapview/tokio-tungstenite)** [![GitHub stars](https://img.shields.io/github/stars/snapview/tokio-tungstenite?style=social&color=white)](https://github.com/snapview/tokio-tungstenite/stargazers)  
+- **[Tokio-Tungstenite (`snapview/tokio-tungstenite`)](https://github.com/snapview/tokio-tungstenite)** [![GitHub_Stars](https://img.shields.io/github/stars/snapview/tokio-tungstenite?style=social&color=white)](https://github.com/snapview/tokio-tungstenite/stargazers)  
   Asynchronous WebSocket library for Rust built on Tokio, widely used for high-throughput edge proxies and custom WebSocket gateways.
 
-- **[AnyCable (`anycable/anycable`)](https://github.com/anycable/anycable)** [![GitHub stars](https://img.shields.io/github/stars/anycable/anycable?style=social&color=white)](https://github.com/anycable/anycable/stargazers)  
+- **[AnyCable (`anycable/anycable`)](https://github.com/anycable/anycable)** [![GitHub_Stars](https://img.shields.io/github/stars/anycable/anycable?style=social&color=white)](https://github.com/anycable/anycable/stargazers)  
   High-performance open-source real-time server written in Go and Rust that offloads WebSocket connections from Ruby on Rails, Laravel, or Node.js backends via gRPC/HTTP RPC.
 
-- **[Y-Sweet (`jamsocket/y-sweet`)](https://github.com/jamsocket/y-sweet)** [![GitHub stars](https://img.shields.io/github/stars/jamsocket/y-sweet?style=social&color=white)](https://github.com/jamsocket/y-sweet/stargazers)  
+- **[Y-Sweet (`jamsocket/y-sweet`)](https://github.com/jamsocket/y-sweet)** [![GitHub_Stars](https://img.shields.io/github/stars/jamsocket/y-sweet?style=social&color=white)](https://github.com/jamsocket/y-sweet/stargazers)  
   Open-source, high-performance Yjs CRDT WebSocket sync server written in Rust persisting document state directly to S3-compatible object storage.
 
 ---
@@ -167,4 +167,4 @@ Thank you for exploring **Awesome Edge WebSocket Proxying**! If you found this c
 
 ## ⚖️ Disclaimer
 
-Pricing, free tier limits, company valuations, and star counts are accurate as of December 2026 and are subject to change. Always verify official documentation before making architectural or purchasing decisions.
+Pricing, free tier limits, company valuations, and Stars_Counts are accurate as of December 2026 and are subject to change. Always verify official documentation before making architectural or purchasing decisions.
